@@ -1,0 +1,6 @@
+{
+  "name": "Сөзмерген — ЖИ Бейнеқоңырау Аватары",
+  "description": "Сұрақ қойып, сөзмерген қазақша ЖИ аватарымен нақты уақытта бейнеқоңырау арқылы тілдесуге арналған интерактивті платформа.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
